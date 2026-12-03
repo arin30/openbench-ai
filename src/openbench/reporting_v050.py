@@ -74,6 +74,18 @@ def render_ranking(payload: dict[str, Any], fmt_name: str) -> str:
 
 
 def render_plan(payload: dict[str, Any], fmt_name: str) -> str:
+    if fmt_name == "html":
+        from openbench.html_report import _page, esc
+        from openbench.html_report import _table as html_table
+
+        rows = [[k, fmt(v) if isinstance(v, float) else v]
+                for k, v in payload.items() if not isinstance(v, (dict, list))]
+        body = "<h1>OpenBench AI sample-size plan</h1>"
+        body += html_table(["Field", "Value"], rows)
+        if payload.get("assumption"):
+            body += f"<p>Assumption: {esc(payload['assumption'])}.</p>"
+        body += "<p>Plans are approximate: they assume the items you will use behave like the inputs given here.</p>"
+        return _page("OpenBench AI sample-size plan", body)
     _check_format(fmt_name)
     if fmt_name == "json":
         return to_json(payload)

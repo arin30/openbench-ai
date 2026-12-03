@@ -563,7 +563,7 @@ def build_parser() -> argparse.ArgumentParser:
     plan_parser.add_argument("--alpha", type=float, default=0.05)
     plan_parser.add_argument("--power", type=float, default=0.8)
     plan_parser.add_argument("--output", type=str, default=None)
-    plan_parser.add_argument("--format", choices=["json", "markdown", "csv"], default="markdown")
+    plan_parser.add_argument("--format", choices=["json", "markdown", "csv", "html"], default="markdown")
 
     judge_parser = subparsers.add_parser(
         "judge",

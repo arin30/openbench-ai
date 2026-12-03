@@ -66,3 +66,5 @@ answer is cautious. Pilot runs give a better estimate.
 
 [Power](glossary.md#power-and-minimum-detectable-difference) for binary metrics is computed exactly for the [McNemar test](glossary.md#mcnemar-test) that `analyze` uses (normal
 approximation above 3,000 items). See [statistical_methodology.md](statistical_methodology.md), section 19.
+
+Sample-size plans also support `--format html --output plan.html` for a self-contained, shareable report with the same inputs, results, and caveats.

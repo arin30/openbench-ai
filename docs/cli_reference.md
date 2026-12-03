@@ -252,7 +252,7 @@ v0.5.0: how many questions are needed to detect a difference (or what n can dete
 | `--alpha` |  | `0.05` |  |  |
 | `--power` |  | `0.8` |  |  |
 | `--output` |  |  |  |  |
-| `--format` |  | `markdown` | `json`, `markdown`, `csv` |  |
+| `--format` |  | `markdown` | `json`, `markdown`, `csv`, `html` |  |
 
 ## `openbench judge`
 
